@@ -1,0 +1,23 @@
+{
+  "name": "miona-sretenovic-rvtech-matf",
+  "version": "1.0.0",
+  "description": "This repository contains a project developed as part of the **professional course** \r **“Cloud Application Development (Amazon Web Services)”**, organized and delivered by\r **Rivian**.",
+  "homepage": "https://github.com/miona7/miona-sretenovic-rvtech-matf#readme",
+  "bugs": {
+    "url": "https://github.com/miona7/miona-sretenovic-rvtech-matf/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miona7/miona-sretenovic-rvtech-matf.git"
+  },
+  "license": "ISC",
+  "author": "miona",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
